@@ -57,7 +57,7 @@
   "url": "https://checkpointqc.com/",
   "image": "https://checkpointqc.com/icon.png",
   "downloadUrl": "https://apps.apple.com/app/checkpoint-qc/id6799437440",
-  "softwareVersion": "1.2",
+  "softwareVersion": "1.2.2",
   "screenshot": [
     "https://checkpointqc.com/shot-verify.png",
     "https://checkpointqc.com/shot-sky-pass.png",
@@ -351,7 +351,7 @@
       <div class="card">
         <div class="ico">🔍</div>
         <h3>Real file verification</h3>
-        <p>Reads a deliverable's codec, raster, frame rate, colour, audio and timecode via AVFoundation, and flags every parameter pass / warn / fail. QuickTime &amp; MP4 — ProRes, H.264, HEVC.</p>
+        <p>Reads a deliverable's codec, raster, frame rate, colour, audio and timecode, and flags every parameter pass / warn / fail. QuickTime, MP4 and MXF — ProRes, AVC-Intra, H.264, HEVC.</p>
       </div>
       <div class="card">
         <div class="ico">🔊</div>
@@ -524,6 +524,14 @@
     },
     {
       "@type": "Question",
+      "name": "My file starts with bars and a clock. Does the start timecode still pass?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, where the broadcaster's document asks for that leader. Checkpoint QC reads the timecode of the file's first frame. For ITV, Channel 4, BBC and others that ask for bars, a slate or a clock before the programme, it accepts both the leader start and the programme start, and shows you both. It does not look for the bars or clock in the picture, so check those by eye."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Can I QC audio-only deliverables?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -577,6 +585,10 @@
       <details>
         <summary>Does it check DCP and IMF packages?</summary>
         <div class="faq-a"><p>Yes — including the asset map, packing list and composition playlist, alongside the video, audio and timecode checks.</p></div>
+      </details>
+      <details>
+        <summary>My file starts with bars and a clock. Does the start timecode still pass?</summary>
+        <div class="faq-a"><p>Yes, where the broadcaster's document asks for that leader. Checkpoint QC reads the timecode of the file's first frame. For ITV, Channel 4, BBC and others that ask for bars, a slate or a clock before the programme, it accepts both the leader start and the programme start, and shows you both. It does not look for the bars or clock in the picture, so check those by eye.</p></div>
       </details>
       <details>
         <summary>Can I QC audio-only deliverables?</summary>
